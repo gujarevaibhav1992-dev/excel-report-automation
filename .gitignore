@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+*.db
+output/
+prices.csv
+products.json
+sample_data/
+sales_report.xlsx
